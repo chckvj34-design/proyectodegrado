@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Violencia en el Ecuador</title>
+    <style>
+        /* Configuración del Fondo */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('fondo.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            text-align: center;
+        }
+
+        /* Capa oscura para que el texto se lea mejor */
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Contenedor de Imágenes con Efecto */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            width: 200px;
+            height: 300px;
+            overflow: hidden;
+            border-radius: 15px;
+            transition: width 0.5s ease, transform 0.3s ease;
+            cursor: pointer;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Efecto de expansión al pasar el mouse */
+        .card:hover {
+            width: 400px;
+            transform: scale(1.05);
+        }
+
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Botón de WordPress */
+        .btn-wordpress {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #21759b;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-wordpress:hover {
+            background-color: #d54e21;
+        }
+
+        /* Footer con logo y autores */
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            margin-top: 50px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .logo img {
+            height: 140px; /* Ajusta el tamaño de tu logo aquí */
+        }
+
+        .autores {
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+        <header>
+            <h1>Violencia en el Ecuador</h1>
+        </header>
+
+        <div class="gallery">
+            <div class="card"><img src="protesta.jpg" alt="protesta"></div>
+            <div class="card"><img src="todo.jpg" alt="todo"></div>
+            <div class="card"><img src="mujeres.jpg" alt="mujeres"></div>
+        </div>
+
+        <div class="content-section">
+            <p>
+                La situación de seguridad en el país es un tema de vital importancia. 
+                A través de esta pagina, analizamos los factores y el impacto social 
+                que este fenómeno ha generado en la comunidad ecuatoriana.
+            </p>
+            <a href="https://kvj8.wordpress.com/seleccione/" class="btn-wordpress" target="_blank">
+                VER MAS
+            </a>
+        </div>
+
+        <footer>
+            <div class="logo">
+                <img src="llogo.jpg" alt="logo">
+            </div>
+            <div class="autores">
+                Autores: Valeria Huacon
+                 Kimberly Cusme
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
